@@ -13,5 +13,13 @@
     "body-parser": "^2.2.0",
     "cors": "^2.8.5",
     "express": "^5.1.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PakDe14/CodeCamp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PakDe14/CodeCamp/issues"
+  },
+  "homepage": "https://github.com/PakDe14/CodeCamp#readme"
 }
